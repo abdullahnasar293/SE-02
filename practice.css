@@ -1,0 +1,103 @@
+.T {
+    height: 100px;
+    width: 100%; 
+    object-fit: cover;
+}
+
+h1, h2 {
+    text-align: center;
+    background-color: green;
+    border-radius: 20px;
+    color: white;
+    padding: 5px;
+}
+
+p {
+    text-align: center;
+}
+
+nav {
+    background-color: rgb(2, 48, 2);
+    color: white;
+    font-weight: bold;
+    padding: 10px 0;
+}
+
+
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+hr {
+    color: rgb(2, 48, 2);
+    border: solid 2px;
+}
+
+
+.content-row {
+    display: flex;
+    justify-content: center; 
+    align-items: center;     
+    gap: 30px;              
+    margin: 25px 0;
+}
+
+.Pic {
+    border-radius: 20px;
+    width: 300px;
+    border: solid 3px green;
+    display: block;
+}
+
+.services {
+    background-color: rgb(145, 218, 145);
+    width: 280px;
+    padding: 15px 25px;
+    border: solid 2px rgb(2, 48, 2);
+    border-radius: 10px;
+}
+
+.services ul {
+    text-align: left; 
+    margin-top: 10px;
+}
+
+
+table {
+    margin: 30px auto; 
+    border: solid 2px rgb(2, 48, 2);
+    border-collapse: collapse;
+    font-weight: bold;
+}
+
+th {
+    padding: 12px 25px;
+    background-color: rgb(2, 48, 2);
+    color: white;
+    border: 1px solid rgb(2, 48, 2);
+}
+
+td {
+    padding: 12px 25px;
+    border: 1px solid rgb(2, 48, 2);
+    text-align: center;
+}
+
+.ab_foot {
+    text-align: center;
+    margin: 20px 0;
+}
+
+footer {
+    background-color: green;
+    color: white;
+    border-radius: 20px;
+    padding: 5px;
+}
